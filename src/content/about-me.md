@@ -12,7 +12,7 @@ Alongside enterprise leadership, I spearhead AI-assisted software engineering pr
 
 - **AI & Agents:** Model Context Protocol (`@modelcontextprotocol/sdk`), Claude Agent SDK, Structured JSON LLM Pipelines, Agentic Engineering (`AGENTS.md`, Claude Code, Windsurf)
 - **Frontend:** TypeScript, React 19, Next.js (App Router), Angular (v21+, Nx, NGXS), SvelteKit, Astro, Tailwind CSS, Three.js / React Three Fiber, WebSockets, PWA, Electron
-- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers & Pages Functions, Cloudflare D1 (SQLite), REST APIs, Zod
+- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers, REST APIs, Zod
 - **Testing & Infra:** Docker & Docker Compose, Playwright, Vitest, Testcontainers, Turborepo, Nx, pnpm Workspaces, CI/CD, Linux / systemd, Nginx, Tailscale
 
 ## Flagship Builds
@@ -23,7 +23,7 @@ Alongside enterprise leadership, I spearhead AI-assisted software engineering pr
 - **[ZÜ Craft](https://zucraft.shop)** — Bilingual (TR/EN) mobile-first scroll-driven **3D WebGL** luxury showcase built with Next.js 15, React Three Fiber, GSAP ScrollTrigger, and Lenis.
 - **[Ozkonak Elektrik](https://ozkonakelektrik.com.tr)** — High-performance corporate web platform built with Astro, GSAP, and Tailwind CSS.
 - **[yt-player](https://github.com/Squadrone61/yt-player)** — Cross-platform Electron desktop app for YouTube Music with system tray, OS media keys, and auto-updates.
-- **Private Builds:** *Akyüz Perde Home* (multi-user Cloudflare Pages Functions + D1 SQLite cloud accounting/POS with PBKDF2/HMAC-SHA256 JWT auth) and *safapi* (Tailscale-isolated Raspberry Pi 5 home gateway & offline-first PWA managing 8 systemd services and 11 self-hosted apps).
+- **Hobby Home Lab:** Tailscale-isolated Raspberry Pi 5 home gateway & offline-first PWA control plane managing 8 systemd services and 11 self-hosted apps behind Nginx and WireGuard.
 
 ## Education & Certifications
 
