@@ -12,7 +12,7 @@ Alongside enterprise leadership, I spearhead AI-assisted software engineering pr
 
 - **AI & Agents:** Model Context Protocol (`@modelcontextprotocol/sdk`), Claude Agent SDK, Structured JSON LLM Pipelines, Agentic Engineering (`AGENTS.md`, Claude Code, Windsurf)
 - **Frontend:** TypeScript, React 19, Next.js (App Router), Angular (v21+, Nx, NGXS), SvelteKit, Astro, Tailwind CSS, Three.js / React Three Fiber, WebSockets, PWA, Electron
-- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers & Pages Functions, Cloudflare D1 (SQLite), Hono, REST APIs, Zod, Typesense
+- **Backend & Edge:** Node.js, PostgreSQL, Prisma, Cloudflare Workers & Pages Functions, Cloudflare D1 (SQLite), REST APIs, Zod, Typesense
 - **Testing & Infra:** Docker & Docker Compose, Playwright, Vitest, Testcontainers, Turborepo, Nx, pnpm Workspaces, CI/CD, Linux / systemd, Nginx, Tailscale
 
 ## Flagship Builds
