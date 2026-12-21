@@ -1,20 +1,29 @@
-+--------------------------------------+
-|            USEFUL LINKS              |
-+--------------------------------------+
-|                                      |
-|  > GitHub                            |
-|    github.com/Squadrone61            |
-|                                      |
-|  > LinkedIn                          |
-|    linkedin.com/in/safa-akyuz        |
-|                                      |
-|  > Unseen Servant (Project)          |
-|    unseenservant.safaakyuz.com      |
-|                                      |
-|  > Ozkonak Elektrik (Project)        |
-|    ozkonakelektrik.com.tr            |
-|                                      |
-|  > Zu Craft (Project)                |
-|    zucraft.shop                      |
-|                                      |
-+--------------------------------------+
++----------------------------------------------------+
+|                   USEFUL LINKS                     |
++----------------------------------------------------+
+|                                                    |
+|  > GitHub                                          |
+|    https://github.com/Squadrone61                  |
+|                                                    |
+|  > LinkedIn                                        |
+|    https://www.linkedin.com/in/safa-akyuz/         |
+|                                                    |
+|  > Unseen Servant (AI D&D + MCP Platform)          |
+|    https://unseenservant.safaakyuz.com             |
+|                                                    |
+|  > re-news (Claude Agent SDK Newsletter Agent)     |
+|    https://github.com/Squadrone61/re-news          |
+|                                                    |
+|  > Halaqat (TÜBİTAK Research Visualization)        |
+|    https://halaqat.com.tr                          |
+|                                                    |
+|  > ZÜ Craft (3D WebGL Luxury Showcase)             |
+|    https://zucraft.shop                            |
+|                                                    |
+|  > Ozkonak Elektrik (Corporate Website)            |
+|    https://ozkonakelektrik.com.tr                  |
+|                                                    |
+|  > yt-player (Electron Desktop App)                |
+|    https://github.com/Squadrone61/yt-player        |
+|                                                    |
++----------------------------------------------------+

@@ -1,13 +1,17 @@
-+--------------------------------------+
-|          CONTACT INFORMATION         |
-+--------------------------------------+
-|                                      |
-|  Name:   Safa Akyuz                  |
-|  Email:  safaakyuz@outlook.com.tr    |
-|  GitHub: github.com/Squadrone61      |
-|  Web:    safaakyuz.com               |
-|                                      |
-|  Open to freelance & collaboration.  |
-|  Feel free to reach out!             |
-|                                      |
-+--------------------------------------+
++------------------------------------------------+
+|              CONTACT INFORMATION               |
++------------------------------------------------+
+|                                                |
+|  Name:     Safa Akyüz                          |
+|  Role:     Frontend Lead & Full-Stack AI Eng   |
+|  Location: Turkey (UTC+3 · Global Remote)      |
+|  Email:    safaakyuz@outlook.com.tr            |
+|  GitHub:   https://github.com/Squadrone61      |
+|  LinkedIn: https://linkedin.com/in/safa-akyuz  |
+|  Web:      https://safaakyuz.com               |
+|                                                |
+|  Open to global remote Senior/Staff AI         |
+|  Product, Full-Stack & Frontend Lead roles.    |
+|  (B2B / Contractor / EOR · EU & US-East hours) |
+|                                                |
++------------------------------------------------+

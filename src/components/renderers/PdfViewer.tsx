@@ -7,6 +7,8 @@ interface PdfViewerProps {
 }
 
 export function PdfViewer({ file }: PdfViewerProps) {
+  const pdfUrl = file.url || '/resume.pdf'
+
   return (
     <div className="flex flex-col items-center justify-center h-full gap-6 p-6">
       <div className="text-crt-green">
@@ -17,14 +19,14 @@ export function PdfViewer({ file }: PdfViewerProps) {
         <h2 className="font-pixel text-[10px] text-crt-green-bright mb-2">
           {file.name}
         </h2>
-        <p className="font-mono text-xs text-crt-green-dim">
-          PDF document
+        <p className="font-mono text-xs text-crt-green">
+          {file.description || 'ATS-optimized PDF resume'}
         </p>
       </div>
 
       <div className="flex gap-3">
         <motion.a
-          href="/resume.pdf"
+          href={pdfUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="px-4 py-2 border border-crt-green text-crt-green font-mono text-sm hover:bg-crt-green hover:text-crt-bg transition-colors inline-block"
@@ -34,9 +36,9 @@ export function PdfViewer({ file }: PdfViewerProps) {
           Open PDF →
         </motion.a>
         <motion.a
-          href="/resume.pdf"
+          href={pdfUrl}
           download
-          className="px-4 py-2 border border-crt-green-dim text-crt-green-dim font-mono text-sm hover:border-crt-green hover:text-crt-green transition-colors inline-block"
+          className="px-4 py-2 border border-crt-green/70 text-crt-green font-mono text-sm hover:border-crt-green hover:bg-crt-green/15 transition-colors inline-block"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
         >
