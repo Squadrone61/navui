@@ -20,7 +20,7 @@ export function PdfViewer({ file }: PdfViewerProps) {
           {file.name}
         </h2>
         <p className="font-mono text-xs text-crt-green">
-          {file.description || 'ATS-optimized PDF resume'}
+          {file.description || 'ATS-optimized PDF resume'} · Selectable-text PDF
         </p>
       </div>
 
