@@ -4,7 +4,7 @@ I'm **Safa Akyüz** — a **Frontend Discipline Lead & Full-Stack AI Engineer** 
 
 ## What I Do
 
-I lead the Frontend discipline at **Etiya** (Remote, since Jan 2025), mentoring **2–4 engineers** and architecting an enterprise **Angular (v21+) Nx monorepo** serving **7 enterprise clients** (4 telecom operators and 3 cross-industry organizations) with Atomic Design component libraries, NGXS state management, and modular client plugin architectures.
+I lead the Frontend discipline at **Etiya** (Remote, since Jan 2025), mentoring **2–4 engineers** and architecting an enterprise **Angular (v21+) Nx monorepo** serving **multiple enterprise telecom and B2B clients** with Atomic Design component libraries, NGXS state management, and modular client plugin architectures.
 
 Alongside enterprise leadership, I spearhead AI-assisted software engineering practices (`AGENTS.md` specifications, role-based docs, and Claude Code / Windsurf workflows) and independently architect end-to-end AI applications using the **Model Context Protocol (MCP)**, **Claude Agent SDK**, **Next.js**, **PostgreSQL**, **Docker**, and **Cloudflare Workers**.
 
