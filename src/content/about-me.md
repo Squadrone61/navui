@@ -8,7 +8,7 @@ I lead the Frontend discipline at **Etiya** (Remote, since Jan 2025), mentoring 
 
 ## Selected Builds
 
-- **[Unseen Servant](https://unseenservant.safaakyuz.com)** — Multiplayer D&D 5e platform with a custom MCP AI Dungeon Master bridge and Cloudflare Worker WebSockets (**49 releases**).
+- **[Unseen Servant](https://unseenservant.safaakyuz.com)** — Multiplayer D&D 5e platform with a custom MCP AI Dungeon Master bridge and Cloudflare Worker WebSockets.
 - **[re-news](https://github.com/Squadrone61/re-news)** — Self-hosted Docker Compose AI newsletter pipeline built with the Claude Agent SDK, Next.js, PostgreSQL, and Prisma.
 - **[Halaqat](https://halaqat.com.tr)** — TÜBİTAK academic research visualization platform built with SvelteKit and Three.js on Cloudflare Workers.
 - **[ZÜ Craft](https://zucraft.shop)** — Bilingual 3D WebGL showcase built with Next.js and React Three Fiber.
